@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.your-domain.lk/sitemap.xml
+Sitemap: https://madurapriya.com/sitemap.xml

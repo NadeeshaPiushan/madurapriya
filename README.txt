@@ -2,8 +2,7 @@ MADURAPRIYA MULTIMEDIA STUDIO (PVT) LTD – MMS PRODUCTION WEBSITE
 Updated 5 December 2026 (SEO and fixes)
 
 BEFORE PUBLISHING – PLEASE DO THESE
-1. Website address: find "https://www.your-domain.lk" in index.html, robots.txt and
-   sitemap.xml and replace it with the real address (keep the trailing slash).
+1. Website address is set to https://madurapriya.com/ (matches the CNAME file).
 2. Social links: the footer icons are hidden inside an HTML comment in index.html.
    Put in the real Facebook / TikTok / Instagram / YouTube page URLs and remove the
    comment markers.
