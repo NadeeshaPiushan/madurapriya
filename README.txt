@@ -1,16 +1,35 @@
-MADURAPRIYA MULTIMEDIA STUDIO (PVT LTD) WEBSITE
+MADURAPRIYA MULTIMEDIA STUDIO (PVT) LTD – MMS PRODUCTION WEBSITE
+Updated 5 December 2026 (SEO and fixes)
 
-Latest updates:
-- Removed baked-in logo and lower feature-strip overlays from product and hero photographs by reframing images.
-- Added a clean business-card photograph and a dedicated flyers/leaflets image.
-- Restored the production-capability section to its icon-and-text card layout.
-- Added Facebook, TikTok, Instagram and YouTube icons in the footer.
+BEFORE PUBLISHING – PLEASE DO THESE
+1. Website address: find "https://www.your-domain.lk" in index.html, robots.txt and
+   sitemap.xml and replace it with the real address (keep the trailing slash).
+2. Social links: the footer icons are hidden inside an HTML comment in index.html.
+   Put in the real Facebook / TikTok / Instagram / YouTube page URLs and remove the
+   comment markers.
+3. Capabilities: the old "planned" wording was removed. Please confirm that digital,
+   offset and UV printing, CNC and laser cutting are all available now, or remove any
+   that are not.
+4. After going live: add the site to Google Search Console, submit sitemap.xml, and
+   create or claim a Google Business Profile with the same name, address and phone.
 
-IMPORTANT: Social icons currently link to the platforms' home pages. Replace these URLs in index.html with the company's actual social profile URLs before publishing.
-Please verify all product/service descriptions, contact details and production capabilities before launch.
+WHAT CHANGED
+- SEO: new title and meta description with local keywords (Kotikawatta, Colombo);
+  canonical URL; Open Graph / Twitter share tags and a 1200x630 share image;
+  structured data (LocalBusiness, Organization, WebSite, FAQPage); robots.txt,
+  sitemap.xml, favicons and web manifest; descriptive image alt text; FAQ section.
+- Speed: images resized (3.8 MB -> under 1 MB), width/height set to stop layout jumps,
+  hero image preloaded, fewer font weights.
+- Design: accent colour changed from red to the MMS logo orange; "Since 1986" added.
+- Naming: Madurapriya Multimedia Studio (Pvt) Ltd, trading as MMS Production, a
+  company of Madurapriya Group, used consistently, including in WhatsApp messages.
+- Contact: tappable phone number, Google Maps link for the address.
+- Mobile: larger text, compact WhatsApp button, single-line top bar, steps and
+  capabilities stacked in one column.
+- Fixes: "Large format" filter button added; unused capability photos removed;
+  accessibility improvements (menu state, skip link, focus outlines, contrast).
 
-
-LATEST IMAGE UPDATE (5 December 2026)
-- Replaced all eight popular-product images with the newly supplied MMS product photographs.
-- Replaced the homepage hero image with the newly supplied hero photograph.
-- Existing image filenames and page layout were retained, so the catalogue structure and styling remain unchanged.
+STILL RECOMMENDED
+- Replace the AI-style mockup photos with real photos of your work and workshop.
+- Use an email address on your own domain instead of Gmail.
+- Add opening hours (to the page and to the structured data).
